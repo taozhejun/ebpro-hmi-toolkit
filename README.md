@@ -1,5 +1,7 @@
 # EasyBuilder Pro HMI 技能包
 
+首个公开版本为 **v1.0.0**。
+
 用 I/O 点表或 YAML 规格生成威纶通 HMI 工程。可通过命令行、Python SDK 或支持 MCP 的 AI 客户端调用。
 
 ## 支持的功能
@@ -20,7 +22,7 @@
 需要 Python 3.10 或更高版本。在 PowerShell 中运行以下命令，安装工具包及点表、YAML 和截图依赖。
 
 ```powershell
-python -m pip install "emtp-toolkit[sim,yaml,xlsx] @ https://github.com/taozhejun/ebpro-hmi-toolkit/releases/download/v2.5.3/emtp_toolkit-2.5.3-py3-none-any.whl"
+python -m pip install "emtp-toolkit[sim,yaml,xlsx] @ https://github.com/taozhejun/ebpro-hmi-toolkit/releases/download/v1.0.0/emtp_toolkit-1.0.0-py3-none-any.whl"
 python -m emtp_toolkit install-ai --target agents
 python -m emtp_toolkit --help
 ```
