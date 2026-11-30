@@ -1,6 +1,6 @@
 # EasyBuilder Pro HMI 技能包
 
-当前最新版本为 **v1.0.1**。
+当前最新版本为 **v1.0.2**。
 
 用 I/O 点表或 YAML 规格生成威纶通 HMI 工程。可通过命令行、Python SDK 或支持 MCP 的 AI 客户端调用。
 
@@ -22,7 +22,7 @@
 需要 Python 3.10 或更高版本。在 PowerShell 中运行以下命令，安装工具包及点表、YAML 和截图依赖。
 
 ```powershell
-python -m pip install "emtp-toolkit[sim,yaml,xlsx] @ https://github.com/taozhejun/ebpro-hmi-toolkit/releases/download/v1.0.1/emtp_toolkit-1.0.1-py3-none-any.whl"
+python -m pip install "emtp-toolkit[sim,yaml,xlsx] @ https://github.com/taozhejun/ebpro-hmi-toolkit/releases/download/v1.0.2/emtp_toolkit-1.0.2-py3-none-any.whl"
 python -m emtp_toolkit install-ai --target agents
 python -m emtp_toolkit --help
 ```
@@ -48,5 +48,7 @@ python -m emtp_toolkit lint station.emtp
 
 ```powershell
 python -m emtp_toolkit verify station.emtp
-python -m emtp_toolkit simulate station.emtp --screenshot-dir shots
+python -m emtp_toolkit simulate station.exob --screenshot-dir shots --clicks "240,30;400,30"
 ```
+
+Windows 下，`simulate` 和 `deliver --simulate` 默认在隐藏桌面运行。需要观察窗口时可使用 `--visible` 或设置 `EMTP_SIM_VISIBLE=1`。如果系统拒绝创建隐藏桌面，工具会发出警告并在当前桌面继续运行。
