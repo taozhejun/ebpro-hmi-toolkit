@@ -1,5 +1,7 @@
 # EasyBuilder Pro HMI 技能包
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 当前最新版本为 **v1.0.5**。
 
 用 I/O 点表或 YAML 规格生成威纶通 HMI 工程。可通过命令行、Python SDK 或支持 MCP 的 AI 客户端调用。
@@ -52,3 +54,7 @@ python -m emtp_toolkit simulate station.exob --screenshot-dir shots --clicks "24
 ```
 
 Windows 下，`simulate` 和 `deliver --simulate` 默认在隐藏桌面运行。需要观察窗口时可使用 `--visible` 或设置 `EMTP_SIM_VISIBLE=1`。如果系统拒绝创建隐藏桌面，工具会发出警告并在当前桌面继续运行。
+
+## 许可证
+
+本仓库及 v1.0.5 工具包中由 taozhejun 持有版权的代码采用 [MIT 许可证](LICENSE)。允许商用、修改和再分发。分发软件副本或实质性部分时，请保留版权声明和许可声明。第三方组件及原厂软件遵循各自的许可条款。
