@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-当前最新版本为 **v1.0.6**。
+当前最新版本为 **v1.0.7**。
 
 用 I/O 点表或 YAML 规格生成威纶通 HMI 工程。可通过命令行、Python SDK 或支持 MCP 的 AI 客户端调用。
 
@@ -24,7 +24,7 @@
 需要 Python 3.10 或更高版本。在 PowerShell 中运行以下命令，安装工具包及点表、YAML 和截图依赖。
 
 ```powershell
-python -m pip install "emtp-toolkit[sim,yaml,xlsx] @ https://github.com/taozhejun/ebpro-hmi-toolkit/releases/download/v1.0.6/emtp_toolkit-1.0.6-py3-none-any.whl"
+python -m pip install "emtp-toolkit[sim,yaml,xlsx] @ https://github.com/taozhejun/ebpro-hmi-toolkit/releases/download/v1.0.7/emtp_toolkit-1.0.7-py3-none-any.whl"
 python -m emtp_toolkit install-ai --target agents
 python -m emtp_toolkit --help
 ```
@@ -57,6 +57,6 @@ Windows 下，`simulate` 和 `deliver --simulate` 默认在隐藏桌面运行。
 
 ## 许可证
 
-本次仅更新许可、版本标识和文档，功能保持不变。Wheel 已声明 `License-Expression: MIT` 和 `License-File: LICENSE`，许可全文位于 `emtp_toolkit-1.0.6.dist-info/licenses/LICENSE`。
+Wheel 已声明 `License-Expression: MIT` 和 `License-File: LICENSE`，许可全文位于 `emtp_toolkit-1.0.7.dist-info/licenses/LICENSE`。
 
 本仓库及发布的工具包中由 taozhejun 持有版权的代码采用 [MIT 许可证](LICENSE)。允许商用、修改和再分发。分发软件副本或实质性部分时，请保留版权声明和许可声明。第三方组件及原厂软件遵循各自的许可条款。
